@@ -1,0 +1,14 @@
+bluez_monitor.rules = {
+  {
+    matches = {
+      {
+        { "device.name", "matches", "6C_DD_BC_1E_BC_3E" }
+      }
+    },
+    apply_properties = {
+      ["bluez5.codecs"] = "[ sbc sbc_xq aac ldac ]",
+      ["bluez5.enable-sbc-xq"] = true,
+      ["bluez5.auto-connect"] = "[ hfp_hf hsp_hs a2dp_sink ]"
+    }
+  }
+}
